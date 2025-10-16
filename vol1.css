@@ -1,0 +1,108 @@
+
+
+body{
+
+background-image: url(img/IMG_4257.PNG);
+
+
+}
+#volume1{
+
+color: #000000;
+background-color: beige; width: 50%; 
+
+}
+
+h3{
+
+
+  font-family: "Coral Pixels", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+#volume1:hover{
+
+color: #35c9d7;
+letter-spacing: 2px;
+font-size: x-large;
+text-decoration: wavy;
+
+}
+
+#welcome{
+
+      font-family: "Nabla", system-ui;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "EDPT" 100,
+    "EHLT" 12;
+
+}
+
+#paragraph1{
+
+ font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #000000;
+  width: 20%;
+  background-color: beige; 
+  position: absolute;
+  left: 10px;
+
+
+}
+
+#paragraph2{
+
+
+ font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #000000;
+  width: 20%;
+  background-color: beige; 
+position: relative;
+left: 100px;
+top: 100%;
+
+}
+
+#paragraph3{
+
+ font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #000000;
+  width: 30%;
+  background-color: beige; 
+position: relative;
+left: 100px;
+
+}
+
+#gif{
+
+position: relative;
+left: 70%;
+
+
+
+
+}
+#paragraph4{
+
+font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color: #000000;
+  width: 30%;
+  background-color: beige; 
+position: relative;
+left: 100px;
+
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="title">a series of events</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Coral+Pixels&family=Jersey+10&family=Nabla&display=swap" rel="stylesheet">
+    
+<link rel="stylesheet" href="vol1.css">
+
+</head>
+<body>
+
+     <center>
+    <h1 style="background-color:rgb(112, 168, 225);">a series of events</h1>
+    <h1 id="volume1">volume 1</h1>
+    <h3>september 10th, 2025</h3>
+
+
+<h1 id="welcome">
+welcome in!
+</h1>
+</center>
+
+
+<p id="paragraph1"> 
+
+    hello! my name is colby. thanks for checking out my blog. i hope you enjoy. let me tell you a little bit about myself. i'm 19 years old (i turn 20 next month). i live in new york city (crazy rightttttt!!!). i like listening to music, playing video games, eating food, watching movies, and a lot of other stuff that i'm too lazy to get into at this moment. 
+
+</p>
+
+<p id="gif">
+
+ 
+   <img src="img/png-gif-8.gif" alt="" height="10%" width="20%">
+
+   </p>
+
+<p id="paragraph2">
+this is going to be a place where i talk about a lot of stuff. from topics to love, music, the city, movies, etc. i have a lot to say and i hope you'll stick around to hear me out. i want to start of volume 1 by talking about a song im currently obssesed with. every week i will give you music recommendations whether you like it or not. 
+
+</p>
+
+<center>
+<p id="paragraph3">
+
+so recently i've been listening to a lot of ambient music. i listen to ambient music almost daily at this point. it helps me really focus in on the shit i need to get done which is so much because i go to an art school (oh my god please help me im so stressed out). i like various ambient artists but to name a few, my favorites are aphex twin, c418, yeule (not an ambient artists alone but has old ambient songs), and you'll never get to heaven. i think ambient music is honestly one of the most important aspects in my life which is probably realluy depressing sounding but it's okay. it clears my head and really just makes my mind shut off which is hard to do a lot of the times. 
+
+</p>
+</center>
+
+<p id="paragraph4">
+my favorite ambient track of all time is titled "#3" by aphex twin. it's a beautiful 7 minute ambient sound that gives the feeling of hope while also feeling alone. i think there's so much beauty in being alone. you can find out a lot about yourself when being alone. at the same time, i hate being alone. (im talking about the act of being alone not lonliness). anyways you can listen to "#3" down below. hope you enjoy. 
+
+
+</p>
+
+<p>
+    <center>
+
+<a href="https://open.spotify.com/track/7glKwbR1DyuIuE6XvZvJbQ?si=d71e956ae64d4992"><img src="img/460396-1.jpg" style="width: 200px;px;height: 200px;px;"></a>
+
+</center>
+
+</p>
+
+
+<center>
+    
+
+<button id="ASong" onClick="playPause()">
+  <audio
+    src="SpotiDown.App - _3 - Aphex Twin.mp3"
+    autoplay
+    loop
+  ></audio>
+  #3
+</button>
+
+<script>
+  var aud = document.getElementById("ASong").children[0];
+  var isPlaying = false;
+  aud.pause();
+
+  function playPause() {
+    if (isPlaying) {
+      aud.pause();
+    } else {
+      aud.play();
+    }
+    isPlaying = !isPlaying;
+  }
+</script>
+
+</center>
+
+
+    
+</body>
+</html>
