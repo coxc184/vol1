@@ -1,3 +1,4 @@
+ * {cursor: url(https://cur.cursors-4u.net/cursors/cur-11/cur1039.cur), auto !important;} 
 
 
 body{
@@ -9,16 +10,30 @@ background-image: url(img/IMG_4257.PNG);
 #volume1{
 
 color: #000000;
-background-color: beige; width: 50%; 
+color: rgb(255, 255, 255);
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
 
+
+}
+
+#header{
+
+
+
+  color: hwb(0 100% 0%);
+font-family: sans-serif;
+ text-shadow: 2px 2px 5px hwb(0 100% 0%);
+    
 }
 
 h3{
 
 
-  font-family: "Coral Pixels", serif;
+  font-family: "Jersey 10", sans-serif;
   font-weight: 400;
   font-style: normal;
+  color: #35c9d7;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
 }
 
 
@@ -33,26 +48,24 @@ text-decoration: wavy;
 
 #welcome{
 
-      font-family: "Nabla", system-ui;
-  font-optical-sizing: auto;
+      font-family: "Jersey 10", sans-serif;
   font-weight: 400;
   font-style: normal;
-  font-variation-settings:
-    "EDPT" 100,
-    "EHLT" 12;
+  color: hwb(186 12% 14%);
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+  
 
 }
 
-#paragraph1{
+#para1{
 
  font-family: "Jersey 10", sans-serif;
   font-weight: 400;
   font-style: normal;
-  color: #000000;
+  color: hsl(0, 0%, 100%);
   width: 20%;
-  background-color: beige; 
-  position: absolute;
-  left: 10px;
+ text-shadow: 2px 2px 5px hwb(186 12% 14%);
+ 
 
 
 }
@@ -63,9 +76,9 @@ text-decoration: wavy;
  font-family: "Jersey 10", sans-serif;
   font-weight: 400;
   font-style: normal;
-  color: #000000;
+  color: hsl(0, 0%, 100%);
   width: 20%;
-  background-color: beige; 
+text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
 position: relative;
 left: 100px;
 top: 100%;
@@ -77,9 +90,9 @@ top: 100%;
  font-family: "Jersey 10", sans-serif;
   font-weight: 400;
   font-style: normal;
-  color: #000000;
+  color: #ffffff;
   width: 30%;
-  background-color: beige; 
+text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
 position: relative;
 left: 100px;
 
@@ -99,10 +112,32 @@ left: 70%;
 font-family: "Jersey 10", sans-serif;
   font-weight: 400;
   font-style: normal;
-  color: #000000;
+  color:#35c9d7;
   width: 30%;
-  background-color: beige; 
-position: relative;
-left: 100px;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5); 
+
+
+}
+
+h1{
+
+  font-family: sans-serif;
+  font-weight: 200;
+
+
+}
+
+#home{
+
+font-family: "Jersey 10", sans-serif;
+
+
+}
+
+#kirby{
+
+margin-left: 60%;
+margin-top: -20%;
+
 
 }
